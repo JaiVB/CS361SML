@@ -1,3 +1,7 @@
+(* Class notes 7: Tree traversals  (slides 50-52)
+   Each one returns the tree's values as a list.
+   "@" appends two lists, "::" puts one element on the front.
+   (Datatype, t2 and t3 repeated so this file runs on its own.) *)
 
 datatype 'a BinaryTree = btempty
                        | bt of 'a * 'a BinaryTree * 'a BinaryTree;
